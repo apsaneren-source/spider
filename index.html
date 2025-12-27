@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man: Web of Heroes</title>
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #101010;
+            color: #fff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            background-image: url('file:///C:/Users/DELL/OneDrive/Desktop/websites/spidey.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .hero-section h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 6px rgba(0, 0, 0, 0.6);
+            margin-bottom: 20px;
+        }
+
+        .hero-section p {
+            font-size: 1.5rem;
+            line-height: 1.8;
+            width: 70%;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .cta-button {
+            padding: 15px 30px;
+            background-color: #e30613;
+            color: #fff;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #b40404;
+            transform: scale(1.05);
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: #141414;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            font-size: 2.5rem;
+            color: #e30613;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #ccc;
+        }
+
+        /* Spider-Man Images Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px 10px;
+            background-color: #1a1a1a;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #101010;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: #e30613;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            color: #b40404;
+        }
+
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-section p {
+                font-size: 1.2rem;
+                width: 90%;
+            }
+
+            .about-section p {
+                font-size: 1rem;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <h1>The Amazing Spider-Man</h1>
+        <p>Swinging through the city, fighting crime, and protecting the innocent, Spider-Man is New York's friendly neighborhood superhero. Join Peter Parker as he balances the duties of a hero with the challenges of everyday life.</p>
+        <button class="cta-button" onclick="window.location.href='#gallery'">Explore the Web</button>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <h2>About Spider-Man</h2>
+        <p>Created by Stan Lee and Steve Ditko, Spider-Man first appeared in Amazing Fantasy #15 in 1962. Peter Parker, a teenager from Queens, is bitten by a radioactive spider, gaining the ability to stick to walls, shoot webs, and possess superhuman strength. But with great power comes great responsibility!</p>
+    </section>
+
+    <!-- Image Gallery -->
+    <section id="gallery" class="gallery">
+        <img src="spidey.jpg" alt="Spider-Man Logo">
+        <img src="1.jpg">
+        <img src="spidey.jpg" alt="Spider-Man Animated Series">
+        <img src="2.jpg" alt="Spider-Man PS4">
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>spideyyy All rights reserved. | <a href="https://www.marvel.com/characters/spider-man" target="_blank">Learn More About Spider-Man</a></p>
+    </footer>
+
+</body>
+</html>
